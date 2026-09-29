@@ -1,0 +1,38 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Python virtual environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets and credentials (keep .env.example files trackable)
+.env
+.env.*
+!.env.example
+
+# IDE-local settings
+.idea/
+
+# Generated emergency records, media, and local communication history
+PyWhatKit_DB.txt
+/evidence/accident_*.jpg
+/evidence/accident_*.mp4
+/evidence/emergency_report_*.txt
+/data/evidence/
+/communication/outbox/
+/communication/hospital_inbox/
