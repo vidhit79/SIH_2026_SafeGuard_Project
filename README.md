@@ -14,7 +14,7 @@ SafeGuard AI follows a layered architecture in which sensors, processing hardwar
 
 The system continuously monitors vehicle movement through multiple sensors. When the configured crash conditions are satisfied, the Raspberry Pi activates the rider-facing camera and starts the verification process.
 
-
+![SafeGuard AI Accident Detection Workflow](assets/Emergency%20Detection%20Workflow%20Infographic.png)
 
 3. Accident Detection Workflow
 
@@ -26,7 +26,7 @@ After detection, the rider-facing camera is activated. YOLO11n-Pose and OpenCV s
 
 If an emergency is confirmed, the system captures a photograph and a 10-second video, retrieves GPS coordinates and generates incident information.
 
-
+![SafeGuard AI System Architecture](assets/SafeGuard%20AI%20System%20Architecture%20Flowchart.png)
 
 4. Hardware and Prototype Development
 
@@ -42,14 +42,14 @@ The software dashboard is intended to provide a visual interface for monitoring 
 
 The following screenshot represents a project development visual.
 
-
+![SafeGuard AI Additional Visual](assets/image.png)
 
 6. Additional Project Visual
 
 The following image provides another visual reference related to the SafeGuard AI project.
 
 
-
+![SafeGuard AI Dashboard](assets/Screenshot%202026-12-20%20215729.png)
 7. Emergency Communication
 
 After incident information is generated, the system checks internet availability.
